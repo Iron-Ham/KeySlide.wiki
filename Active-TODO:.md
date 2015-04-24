@@ -4,4 +4,5 @@
 
 
 ## New Features
-*InstructionController.java: Add more instructions! Probably a new branch for each instruction. Includes creating images.
+* InstructionController.java: Add more instructions! Probably a new branch for each instruction. Includes creating images.
+* Integrated High Score Page. 
