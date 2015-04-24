@@ -1,4 +1,4 @@
-Progress Log:
+#Progress Log
 
 We really should have started this wiki earlier. 
 All functional requirements met. 
